@@ -25,5 +25,11 @@ config.camera = false
 ## outputformat
 GridEdit can export data as json or a custom .txt format. Specify the format you want to use here.
 ```lua
-config.format = 'txt'
+config.format = 'json'
 ```
+
+# palette.lua
+Palettes are stored here.
+
+Palettes are on a per layer basis. In order to define a single palette for all layers, set the layer number to -1.
+
