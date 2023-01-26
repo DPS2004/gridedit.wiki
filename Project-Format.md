@@ -33,3 +33,5 @@ Palettes are stored here.
 
 Palettes are on a per layer basis. In order to define a single palette for all layers, set the layer number to -1.
 
+Tile names should be the same as the filenames in /tiles/ without any extensions.
+
